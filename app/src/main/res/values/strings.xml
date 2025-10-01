@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">8S11DAMADCXMH</string>
+    <string name="p1titulo1">Agenda en Android</string>
+    <string name="lnombre">Ingresa tu nombre</string>
+    <string name="hnombre">Aquí tu nombre</string>
+    <string name="ledad">Ingresa tu edad</string>
+    <string name="hedad">Aquí tu edad</string>
+    <string name="lcorreo">Ingresa tu correo</string>
+    <string name="hcorreo">Aquí tu correo</string>
+    <string name="btn1">Nuevo</string>
+    <string name="bt2">Actualizar</string>
+    <string name="btn3">Borrar</string>
+    <string name="btn4">Guardar</string>
+
+
+</resources>
